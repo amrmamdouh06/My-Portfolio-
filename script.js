@@ -127,3 +127,32 @@ $(function () {
   });
 
 });
+document.querySelectorAll('.grid-section').forEach((section) => {
+  let rafId = null;
+  let targetX = -999;
+  let targetY = -999;
+
+  const updatePos = () => {
+    section.style.setProperty('--mx', `${targetX}px`);
+    section.style.setProperty('--my', `${targetY}px`);
+    rafId = null;
+  };
+
+  section.addEventListener('mousemove', (e) => {
+    const rect = section.getBoundingClientRect();
+    targetX = e.clientX - rect.left;
+    targetY = e.clientY - rect.top;
+
+    if (!rafId) {
+      rafId = requestAnimationFrame(updatePos);
+    }
+  }, { passive: true });
+
+  section.addEventListener('mouseleave', () => {
+    targetX = -999;
+    targetY = -999;
+    if (!rafId) {
+      rafId = requestAnimationFrame(updatePos);
+    }
+  });
+});
