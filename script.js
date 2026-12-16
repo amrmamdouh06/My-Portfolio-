@@ -13,17 +13,20 @@ $(function () {
 
   /* ---- Smooth scroll ---- */
   $('a[href^="#"]').on('click', function (e) {
-    e.preventDefault();
-    var target = $($(this).attr('href'));
-    if (target.length) {
-      $('html, body').animate({ scrollTop: target.offset().top - 70 }, 700, 'swing');
+    var href = $(this).attr('href');
+    if (href && href.length > 1) {
+      e.preventDefault();
+      var target = $(href);
+      if (target.length) {
+        $('html, body').animate({ scrollTop: target.offset().top - 70 }, 700, 'swing');
+      }
     }
   });
 
   /* ---- Mobile Menu ---- */
-  var $toggler   = $('#menuToggler');
-  var $overlay   = $('#mobileOverlay');
-  var $closeBtn  = $('#menuClose');
+  var $toggler     = $('#menuToggler');
+  var $overlay     = $('#mobileOverlay');
+  var $closeBtn    = $('#menuClose');
   var $mobileLinks = $('.mobile-nav-link');
 
   function openMenu() {
@@ -41,27 +44,24 @@ $(function () {
   $toggler.on('click', openMenu);
   $closeBtn.on('click', closeMenu);
 
-  // Close when clicking the backdrop (not the panel)
-  $overlay.on('click', function(e) {
+  $overlay.on('click', function (e) {
     if (!$(e.target).closest('#mobilePanel').length) {
       closeMenu();
     }
   });
 
-  // Close on link click and scroll to section
-  $mobileLinks.on('click', function(e) {
+  $mobileLinks.on('click', function (e) {
     e.preventDefault();
     var target = $($(this).attr('href'));
     closeMenu();
-    setTimeout(function() {
+    setTimeout(function () {
       if (target.length) {
         $('html, body').animate({ scrollTop: target.offset().top - 70 }, 700, 'swing');
       }
     }, 300);
   });
 
-  // Close on ESC key
-  $(document).on('keydown', function(e) {
+  $(document).on('keydown', function (e) {
     if (e.key === 'Escape') closeMenu();
   });
 
@@ -108,22 +108,65 @@ $(function () {
     setTimeout(revealOnScroll, 50);
   });
 
-  /* ---- Contact form ---- */
+  /* ---- Contact form (AJAX via Fetch API) ---- */
   $('#contactForm').on('submit', function (e) {
     e.preventDefault();
-    var btn = $(this).find('button[type="submit"]');
-    btn.html('<i class="fas fa-spinner fa-spin"></i> Sending...');
-    btn.prop('disabled', true);
-    setTimeout(function () {
-      btn.html('<i class="fas fa-check"></i> Sent!');
-      $('#formMsg').slideDown(400);
-      setTimeout(function () {
-        btn.html('<i class="fas fa-paper-plane"></i> Send Message');
-        btn.prop('disabled', false);
-        $('#contactForm')[0].reset();
-        setTimeout(function () { $('#formMsg').slideUp(); }, 5000);
-      }, 3000);
-    }, 1500);
+
+    var form = this;
+    var $btn = $(form).find('button[type="submit"]');
+    var $msgWrapper = $('#formMsg');
+    var $msgBox = $('#formMsgBox');
+    var formData = new FormData(form);
+
+    $btn.html('<i class="fas fa-spinner fa-spin"></i> Sending...');
+    $btn.prop('disabled', true);
+    $msgWrapper.hide();
+
+    fetch($(form).attr('action'), {
+      method: 'POST',
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    })
+      .then(function (response) {
+        return response.json().then(function (data) {
+          return { ok: response.ok, data: data };
+        });
+      })
+      .then(function (result) {
+        if (result.ok && result.data.success) {
+          $btn.html('<i class="fas fa-check"></i> Sent!');
+          $msgBox.css({
+            background: 'rgba(0,245,196,0.1)',
+            border: '1px solid rgba(0,245,196,0.3)',
+            color: 'var(--accent)'
+          }).html('<i class="fas fa-check-circle me-2"></i> Message sent successfully! I\'ll get back to you soon.');
+          $msgWrapper.slideDown(400);
+          form.reset();
+        } else {
+          throw new Error(result.data.message || 'Failed to send message');
+        }
+      })
+      .catch(function () {
+        $btn.html('<i class="fas fa-exclamation-triangle"></i> Try Again');
+        $msgBox.css({
+          background: 'rgba(255,107,107,0.1)',
+          border: '1px solid rgba(255,107,107,0.35)',
+          color: 'var(--accent3)'
+        }).html('<i class="fas fa-times-circle me-2"></i> Couldn\'t send message. Please check your Access Key or try WhatsApp.');
+        $msgWrapper.slideDown(400);
+      })
+      .finally(function () {
+        setTimeout(function () {
+          $btn.html('<i class="fas fa-paper-plane"></i> Send Message');
+          $btn.prop('disabled', false);
+        }, 2500);
+
+        setTimeout(function () {
+          $msgWrapper.slideUp();
+        }, 6000);
+      });
   });
 
 });
