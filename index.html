@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Portfolio || Amr ElSheikh</title>
 
-  <link href="/YOUR_PATH/favicon.ico" rel="icon" type="image/x-icon">
-  <link href="data:image/x-icon;base64,AAABAAEAEBAAAAEAGABoAwAAFgAAACgAAAAQAAAAIAAAAAEAGAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAAAAA2IQw2IQw9ODM2IQw2IQw2IQw2IQw2IQw2IQw2IQyZj4SZj4QSCwMSCwMSCwM2IQw2IQyZj4SZj4Q9ODM9ODMSCwMSCwMSCwMSCwMSCwOZj4SZj4SZj4SZj4Q2IQw2IQw9ODMSCwOZj4QSCwMSCwM9ODOAfnwSCwMSCwMSCwM2IQw2IQwSCwMSCwMSCwM9ODMAAAA9ODOZj4SZj4Q2IQwSCwOAfnyAfnyAfnw2IQwSCwMSCwMSCwNcPBo9ODM9ODMAAAA9ODM9ODOZj4SZj4SZj4QSCwMSCwMSCwM2IQwSCwM2IQxcPBo9ODMAAAAAAAAAAAAAAAA9ODM9ODMSCwMXFhQ2IQwSCwMSCwNcPBpcPBo9ODM9ODM9ODMAAAAAAAAAAAAAAAA9ODM9ODM2IQwXFhRcPBpcPBpcPBpcPBpcPBo9ODM9ODNcPBo9ODMAAAAAAAAAAAAAAAA9ODMSCwMXFhRcPBoSCwMSCwMSCwMSCwM2IQw9ODNcPBpcPBoAAAAAAAAAAAAAAAAAAAASCwMXFhQSCwMSCwMSCwMKCgoKCgo2IQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2IQyZj4Q2IQw2IQw2IQwSCwMSCwM2IQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2IQzUz8kSCwMSCwMSCwMSCwMSCwM2IQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2IQzUz8kPDw7w6N/w6N/w6N/w6N82IQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2IQw9ODMPDw7w6N/w6N/w6N/w6N82IQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2IQyZj4QSCwMSCwMSCwM2IQw2IQw2IQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2IQyZj4QSCwMSCwMSCwM2IQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2IQwSCwOZj4QSCwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQAAgAMAAMADAADAAwAA4AkAAPAPAADwDwAA8A8AAPAPAADwDwAA8A8AAPgfAAD8PwAA" rel="icon" type="image/x-icon">
+  <link href="img/favicon.ico" rel="icon" type="image/x-icon">
+
   <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
   <!-- Font Awesome -->
@@ -44,15 +44,12 @@
 <!-- =================== MOBILE MENU OVERLAY =================== -->
 <div class="mobile-overlay" id="mobileOverlay">
   <div class="mobile-menu-panel" id="mobilePanel">
-    <!-- Close Button -->
     <button class="mobile-close-btn" id="menuClose">
       <i class="fas fa-times"></i>
     </button>
 
-    <!-- Brand in overlay -->
     <div class="mobile-brand">&lt;/<span>Portfolio</span>&gt;</div>
 
-    <!-- Nav Links -->
     <nav class="mobile-nav-links">
       <a class="mobile-nav-link" href="#home" data-num="01">
         <span class="mob-link-num">01</span>
@@ -81,31 +78,25 @@
       </a>
     </nav>
 
-    <!-- Social links -->
     <div class="mobile-socials">
       <a href="https://github.com/amrmamdouh06" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
       <a href="https://www.linkedin.com/in/amr-elsheikh-9a1380398?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-      <a href="https://wa.me/201023906176" target="_blank" class="social-icon" title=" WhatsApp">
-            <i class="fab fa-whatsapp"></i>
-          </a>
+      <a href="https://wa.me/201023906176" target="_blank" class="social-icon" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
     </div>
 
-    <!-- Decorative glow -->
     <div class="mobile-menu-glow"></div>
   </div>
 </div>
 
 <!-- =================== HOME =================== -->
-<section id="home">
-  <div class="home-grid-bg"></div>
+<section id="home" class="grid-section">
   <div class="home-glow"></div>
-  <div class="home-glow2"></div>
+  <!-- <div class="home-glow2"></div> -->
   <div class="container">
     <div class="row align-items-center g-5">
       <div class="col-lg-7 order-2 order-lg-1">
-        <!-- <div class="badge-pill">
-          <i class="fas fa-terminal me-1"></i> AVAILABLE FOR WORK
-        </div> -->
         <h1 class="home-name">
           Hi, I'm<br>
           <span class="highlight">Amr ElSheikh</span>
@@ -126,7 +117,7 @@
           <a href="#projects" class="btn-primary-custom" onclick="event.preventDefault(); document.querySelector('#projects').scrollIntoView({behavior:'smooth'});"> 
              <i class="fas fa-folder-open"></i> View My Work
           </a>
-          <a href="  cv.  " target="_blank" class="btn-outline-custom">
+          <a href="cv.pdf" target="_blank" class="btn-outline-custom">
             <i class="fas fa-download"></i> Download CV
           </a>
         </div>
@@ -137,22 +128,15 @@
           <a href="https://www.linkedin.com/in/amr-elsheikh-9a1380398?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-icon" title="LinkedIn">
             <i class="fab fa-linkedin-in"></i>
           </a>
-          <a href="https://wa.me/201023906176" target="_blank" class="social-icon" title=" WhatsApp">
+          <a href="https://wa.me/201023906176" target="_blank" class="social-icon" title="WhatsApp">
             <i class="fab fa-whatsapp"></i>
           </a>
-          <!-- <a href="https://www.facebook.com/share/1E1mtA41qT/" target="_blank" class="social-icon" title="facebook ">
-            <i class="fab fa-facebook"></i>
-          </a> -->
         </div>
       </div>
       <div class="col-lg-5 order-1 order-lg-2 text-center text-lg-end">
         <div class="photo-wrapper float-anim d-inline-block">
           <div class="photo-frame">
-              <img src="img/3.png" alt="Your Name">
-            <div class="photo-placeholder">
-              <i class="fas fa-user-circle"></i>
-              <p>Your Photo Here</p>
-            </div>
+            <img src="img/3.png" alt="Amr ElSheikh">
           </div>
           <div class="photo-decoration"></div>
           <div class="photo-decoration2"></div>
@@ -163,7 +147,10 @@
 </section>
 
 <!-- =================== ABOUT =================== -->
-<section id="about">
+<section id="about" class="grid-section">
+  <!-- <div class="home-glow"></div> -->
+  <!-- <div class="home-glow2"></div> -->
+
   <div class="container">
     <div class="section-header reveal">
       <p class="section-label">// 01 — WHO AM I</p>
@@ -222,15 +209,9 @@
               <div>
                 <div class="info-label">Availability</div>
                 <div class="mt-1">
-                  <!-- غير هنا بين available و unavailable -->
                   <span class="available-badge">
                     <i class="fas fa-circle" style="font-size:0.5rem"></i> Available
                   </span>
-                  <!-- أو:
-                  <span class="unavailable-badge">
-                    <i class="fas fa-circle" style="font-size:0.5rem"></i> Not Available
-                  </span>
-                  -->
                 </div>
               </div>
             </div>
@@ -253,15 +234,17 @@
 </section>
 
 <!-- =================== SKILLS =================== -->
-<section id="skills">
+<section id="skills" class="grid-section">
   <div class="container">
     <div class="section-header reveal">
       <p class="section-label">// 02 — WHAT I USE</p>
       <h2 class="section-title">My Skills</h2>
       <div class="section-line"></div>
     </div>
+     <!-- <div class="home-grid-bg"></div>
+  <div class="home-glow"></div>
+  <div class="home-glow2"></div> -->
 
-    <!-- Front-End -->
     <div class="skill-category reveal">
       <div class="skill-category-header">
         <span class="skill-cat-icon"><i class="fas fa-palette"></i></span>
@@ -273,12 +256,9 @@
         <div class="skill-tag-pill"><span class="skill-tag-icon">🔷</span> Vue.js</div>
         <div class="skill-tag-pill"><span class="skill-tag-icon">🌪️</span> jQuery</div>
         <div class="skill-tag-pill"><span class="skill-tag-icon">🅱️</span> Bootstrap</div>
-        <!-- <div class="skill-tag-pill"><span class="skill-tag-icon">⚛️</span> React.js</div> -->
-        <!-- <div class="skill-tag-pill"><span class="skill-tag-icon">🌊</span> Tailwind CSS</div> -->
       </div>
     </div>
 
-    <!-- Back-End -->
     <div class="skill-category reveal">
       <div class="skill-category-header">
         <span class="skill-cat-icon"><i class="fas fa-server"></i></span>
@@ -288,11 +268,9 @@
         <div class="skill-tag-pill"><span class="skill-tag-icon">🚀</span> Laravel</div>
         <div class="skill-tag-pill"><span class="skill-tag-icon">🐘</span> PHP</div>
         <div class="skill-tag-pill"><span class="skill-tag-icon">🟢</span> Node.js</div>
-        <!-- <div class="skill-tag-pill"><span class="skill-tag-icon">🚂</span> Express.js</div> -->
       </div>
     </div>
 
-    <!-- Languages -->
     <div class="skill-category reveal">
       <div class="skill-category-header">
         <span class="skill-cat-icon"><i class="fas fa-code"></i></span>
@@ -307,7 +285,6 @@
       </div>
     </div>
 
-    <!-- Data & Database -->
     <div class="skill-category reveal">
       <div class="skill-category-header">
         <span class="skill-cat-icon"><i class="fas fa-database"></i></span>
@@ -318,12 +295,11 @@
         <div class="skill-tag-pill"><span class="skill-tag-icon">📊</span> SQL</div>
       </div>
     </div>
-
   </div>
 </section>
 
 <!-- =================== PROJECTS =================== -->
-<section id="projects">
+<section id="projects" class="grid-section">
   <div class="container">
     <div class="section-header reveal">
       <p class="section-label">// 03 — WHAT I'VE BUILT</p>
@@ -331,7 +307,6 @@
       <div class="section-line"></div>
     </div>
 
-    <!-- Filter Buttons -->
     <div class="d-flex flex-wrap gap-2 mb-5 reveal" id="projectFilters">
       <button class="proj-filter-btn active" data-filter="all">All</button>
       <button class="proj-filter-btn" data-filter="frontend">Front-End</button>
@@ -340,11 +315,10 @@
     </div>
 
     <div class="row g-4" id="projectsGrid">
-      <!-- Project 1 — Front-End -->
       <div class="col-md-6 col-lg-4 reveal proj-item" data-category="frontend">
         <div class="project-card">
           <div class="project-img" style="background:linear-gradient(135deg,#0f2027,#203a43,#2c5364)">
-            <img src="img/5.jpg" width="700px" height="200px">
+            <img src="img/5.jpg" width="700" height="200" alt="Portfolio Dashboard">
           </div>
           <div class="project-body">
             <div class="project-tags">
@@ -363,11 +337,11 @@
           </div>
         </div>
       </div>
-       <!-- Project 2 — Front-End -->
+
       <div class="col-md-6 col-lg-4 reveal proj-item" data-category="frontend">
         <div class="project-card">
           <div class="project-img" style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)">
-            <img src="img/7.png" width="700px" height="200px">
+            <img src="img/7.png" width="700" height="200" alt="GoalZone Football Store">
           </div>
           <div class="project-body">
             <div class="project-tags">
@@ -380,17 +354,17 @@
             <h3 class="project-title">GoalZone || Football Store</h3>
             <p class="project-desc">Official-style Shirts, pro boots, and fan gear from the world's greatest clubs and nations.</p>
             <div class="project-links">
-              <a href="https://amrmamdouh06.github.io/GoalZone/" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="https://github.com/amrmamdouh06/GoalZone" class="proj-link"><i class="fab fa-github"></i> Code</a>
+              <a href="https://amrmamdouh06.github.io/GoalZone/" target="_blank" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/amrmamdouh06/GoalZone" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
             </div>
           </div>
         </div>
       </div>
-      <!-- Project 3 — Front-End -->
-    <div class="col-md-6 col-lg-4 reveal proj-item" data-category="frontend">
+
+      <div class="col-md-6 col-lg-4 reveal proj-item" data-category="frontend">
         <div class="project-card">
           <div class="project-img" style="background:linear-gradient(135deg,#0d0d0d,#1a1a1a,#2d2d2d)">
-            <img src="img/6.png" width="700px" height="200px">
+            <img src="img/6.png" width="700" height="200" alt="Rofof Books Store">
           </div>
           <div class="project-body">
             <div class="project-tags">
@@ -403,17 +377,17 @@
             <h3 class="project-title">Rofof || Books Store</h3>
             <p class="project-desc">Explore 60+ handpicked titles in fiction, sci-fi, mystery, and more — delivered to your door.</p>
             <div class="project-links">
-              <a href="https://amrmamdouh06.github.io/Rofof/" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="https://github.com/amrmamdouh06/Rofof" class="proj-link"><i class="fab fa-github"></i> Code</a>
+              <a href="https://amrmamdouh06.github.io/Rofof/" target="_blank" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/amrmamdouh06/Rofof" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
             </div>
           </div>
         </div>
       </div>
-      <!-- Project 4 — frontend -->
-       <div class="col-md-6 col-lg-4 reveal proj-item" data-category="frontend">
+
+      <div class="col-md-6 col-lg-4 reveal proj-item" data-category="frontend">
         <div class="project-card">
           <div class="project-img" style="background:linear-gradient(135deg,#0d0d0d,#1a1a1a,#2d2d2d)">
-            <img src="img/4.png" width="700px" height="200px">
+            <img src="img/4.png" width="700" height="200" alt="Aurelius Swiss Watches">
           </div>
           <div class="project-body">
             <div class="project-tags">
@@ -426,41 +400,38 @@
             <h3 class="project-title">Aurelius || Swiss Watches</h3>
             <p class="project-desc">Handcrafted timepieces from our Geneva atelier. Each watch tells a story of heritage, innovation, and uncompromising quality.</p>
             <div class="project-links">
-              <a href="https://amrmamdouh06.github.io/Aurelius/" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="https://github.com/amrmamdouh06/Aurelius" class="proj-link"><i class="fab fa-github"></i> Code</a>
+              <a href="https://amrmamdouh06.github.io/Aurelius/" target="_blank" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/amrmamdouh06/Aurelius" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
             </div>
           </div>
         </div>
       </div>  
-       <!-- Project 5 — frontend -->
+
       <div class="col-md-6 col-lg-4 reveal proj-item" data-category="frontend">
-      <div class="project-card">
-        <div class="project-img" style="background:linear-gradient(135deg,#0a2342,#126872,#1a8a77)">
-          <!-- <i class="fas fa-chart-line" style="position:relative;z-index:1;color:#7b5ea7"></i> -->
-           <img src="img/9.png" width="700px" height="200px">
-        </div>
-        <div class="project-body">
-          <div class="project-tags">
-            <span class="project-tag">HTML</span>
-            <span class="project-tag">CSS</span>
-            <span class="project-tag">JavaScript</span>
-            <!-- <span class="project-tag">Bootstrap</span> -->
-            <!-- <span class="project-tag">jQuery</span> -->
+        <div class="project-card">
+          <div class="project-img" style="background:linear-gradient(135deg,#0a2342,#126872,#1a8a77)">
+            <img src="img/9.png" width="700" height="200" alt="CRUD Product Management System">
           </div>
-          <h3 class="project-title">Crud Product Management System</h3>
-          <p class="project-desc">A full-featured product management system that lets users add, update, delete, and search for products with instant pricing and total calculations, all through a clean and responsive interface.</p>
-          <div class="project-links">
-            <a href="https://amrmamdouh06.github.io/Crud/" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
-            <a href="https://github.com/amrmamdouh06/Crud" class="proj-link"><i class="fab fa-github"></i> Code</a>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Crud Product Management System</h3>
+            <p class="project-desc">A full-featured product management system that lets users add, update, delete, and search for products with instant pricing and total calculations, all through a clean and responsive interface.</p>
+            <div class="project-links">
+              <a href="https://amrmamdouh06.github.io/Crud/" target="_blank" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/amrmamdouh06/Crud" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-      <!-- Project 6 — frontend -->
+
       <div class="col-md-6 col-lg-4 reveal proj-item" data-category="frontend">
         <div class="project-card">
           <div class="project-img" style="background:linear-gradient(135deg,#0d0d0d,#1a1a1a,#2d2d2d)">
-            <img src="img/2.png" width="700px" height="200px">
+            <img src="img/2.png" width="700" height="200" alt="Sports Store">
           </div>
           <div class="project-body">
             <div class="project-tags">
@@ -473,34 +444,58 @@
             <h3 class="project-title">Sports Store</h3>
             <p class="project-desc">Engineered apparel for athletes who treat every rep like a record attempt. Brutally simple. Uncompromisingly functional.</p>
             <div class="project-links">
-              <a href="https://sportsstore-bplgajfv.manus.space/" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://sportsstore-bplgajfv.manus.space/" target="_blank" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/amrmamdouh06" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal proj-item" data-category="backend">
+        <div class="project-card">
+          <div class="project-img" style="background:linear-gradient(135deg,#1f1c2c,#2a1f3d,#3a2d5c)">
+            <img src="img/8.png" width="700" height="200" alt="GYM System">
+
+            <!-- <i class="fas fa-robot" style="position:relative;z-index:1;color:#00f5c4"></i> -->
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">PHP</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">AI API</span>
+            </div>
+            <h3 class="project-title"> GYM System</h3>
+            <p class="project-desc">A comprehensive gym management system with user authentication, workout planning, and progress tracking.</p>
+            <div class="project-links">
+              <a href="https://github.com/amrmamdouh06/gym-system" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
               <a href="https://github.com/amrmamdouh06" class="proj-link"><i class="fab fa-github"></i> Code</a>
             </div>
           </div>
         </div>
       </div>
-      <!-- Project 7— Back-End -->
-      <div class="col-md-6 col-lg-4 reveal proj-item" data-category="backend">
+
+         <div class="col-md-6 col-lg-4 reveal proj-item" data-category="backend">
         <div class="project-card">
           <div class="project-img" style="background:linear-gradient(135deg,#1f1c2c,#2a1f3d,#3a2d5c)">
-            <i class="fas fa-robot" style="position:relative;z-index:1;color:#00f5c4"></i>
+            <img src="img/1.png" width="700" height="200" alt="GYM System">
+            <!-- <i class="fas fa-robot" style="position:relative;z-index:1;color:#00f5c4"></i> -->
           </div>
           <div class="project-body">
             <div class="project-tags">
-              <span class="project-tag">Python</span>
-              <span class="project-tag">Django</span>
+              <span class="project-tag">PHP</span>
+              <span class="project-tag">MySQL</span>
               <span class="project-tag">AI API</span>
             </div>
-            <h3 class="project-title">AI Chatbot Platform</h3>
-            <p class="project-desc">Smart chatbot with NLP capabilities integrated with OpenAI, supporting custom training and analytics.</p>
+            <h3 class="project-title">GoalZone || Store System</h3>
+            <p class="project-desc">A modern e-commerce platform for selling fitness products and services.</p>
             <div class="project-links">
-              <a href="#" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+              <a href="https://amrmamdouh06.github.io/GoalZone/" class="proj-link primary"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/amrmamdouh06" class="proj-link"><i class="fab fa-github"></i> Code</a>
             </div>
           </div>
         </div>
       </div>
-      <!-- Project 8 — Full Stack -->
+
       <div class="col-md-6 col-lg-4 reveal proj-item" data-category="fullstack">
         <div class="project-card">
           <div class="project-img" style="background:linear-gradient(135deg,#2c1810,#4a2c18,#6b3a1f)">
@@ -525,15 +520,17 @@
 </section>
 
 <!-- =================== CONTACT =================== -->
-<section id="contact">
+<section id="contact" class="grid-section">
   <div class="container">
     <div class="section-header reveal text-center">
       <p class="section-label">// 04 — GET IN TOUCH</p>
       <h2 class="section-title">Contact Me</h2>
       <div class="section-line mx-auto"></div>
     </div>
+     <!-- <div class="home-grid-bg"></div>
+  <div class="home-glow"></div>
+  <div class="home-glow2"></div> -->
     <div class="row g-4 justify-content-center">
-      <!-- Info -->
       <div class="col-lg-4 reveal">
         <div class="contact-card h-100">
           <h5 class="mb-4" style="font-size:1.1rem;font-weight:700">Let's Connect</h5>
@@ -545,7 +542,7 @@
               <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
               <div>
                 <div class="contact-info-label">Email</div>
-                <div class="contact-info-val"> amrmamdoh30@gmail.com </div>
+                <div class="contact-info-val">amrmamdoh30@gmail.com</div>
               </div>
             </div>
             <div class="contact-info-item">
@@ -566,34 +563,37 @@
           <div class="d-flex gap-3 mt-4">
             <a href="https://github.com/amrmamdouh06" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
             <a href="https://www.linkedin.com/in/amr-elsheikh-9a1380398?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://wa.me/201023906176" target="_blank" class="social-icon" title=" WhatsApp">
-            <i class="fab fa-whatsapp"></i>
-          </a>
-            <!-- <a href="https://www.instagram.com/amr__mamdouh__?igsh=a2g0cGRhN2lpMXJo" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a> -->
-            <!-- <a href="https://www.facebook.com/share/1E1mtA41qT/" target="_blank" class="social-icon"><i class="fab fa-facebook"></i></a> -->
+            <a href="https://wa.me/201023906176" target="_blank" class="social-icon" title="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
           </div>
         </div>
       </div>
+
       <!-- Form -->
       <div class="col-lg-7 reveal">
         <div class="contact-card">
-          <form id="contactForm">
+          <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+            <!-- ضع مفتاح Web3Forms الخاص بإيميلك amrmamdoh30@gmail.com هنا -->
+            <input type="hidden" name="access_key" value="fdc76cd6-0319-45de-89f3-ec7a80fef005">
+            <input type="hidden" name="from_name" value="Portfolio Contact Form">
+
             <div class="row g-4">
               <div class="col-sm-6">
-                <label class="form-label-custom">Your Name</label>
-                <input type="text" class="form-control-custom" placeholder="Your Name" required/>
+                <label class="form-label-custom" for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" class="form-control-custom" placeholder="Your Name" required/>
               </div>
               <div class="col-sm-6">
-                <label class="form-label-custom">Your Email</label>
-                <input type="email" class="form-control-custom" placeholder="Info@example.com" required/>
+                <label class="form-label-custom" for="senderEmail">Your Email</label>
+                <input type="email" id="senderEmail" name="email" class="form-control-custom" placeholder="Info@example.com" required/>
               </div>
               <div class="col-12">
-                <label class="form-label-custom">Subject</label>
-                <input type="text" class="form-control-custom" placeholder="Project Collaboration" required/>
+                <label class="form-label-custom" for="msgSubject">Subject</label>
+                <input type="text" id="msgSubject" name="subject" class="form-control-custom" placeholder="Project Collaboration" required/>
               </div>
               <div class="col-12">
-                <label class="form-label-custom">Message</label>
-                <textarea class="form-control-custom" rows="5" placeholder="Tell me about your project..." required style="resize:vertical"></textarea>
+                <label class="form-label-custom" for="msgBody">Message</label>
+                <textarea id="msgBody" name="message" class="form-control-custom" rows="5" placeholder="Tell me about your project..." required style="resize:vertical"></textarea>
               </div>
               <div class="col-12">
                 <button type="submit" class="btn-primary-custom w-100 justify-content-center">
@@ -601,9 +601,7 @@
                 </button>
               </div>
               <div class="col-12" id="formMsg" style="display:none">
-                <div style="background:rgba(0,245,196,0.1);border:1px solid rgba(0,245,196,0.3);border-radius:8px;padding:14px;text-align:center;color:var(--accent);font-family:var(--font-mono);font-size:0.85rem">
-                  <i class="fas fa-check-circle me-2"></i> Message sent successfully! I'll get back to you soon.
-                </div>
+                <div id="formMsgBox" style="border-radius:8px;padding:14px;text-align:center;font-family:var(--font-mono);font-size:0.85rem"></div>
               </div>
             </div>
           </form>
@@ -613,20 +611,30 @@
   </div>
 </section>
 
+<!-- =================== FLOATING WHATSAPP BUTTON =================== -->
+<a
+  href="https://wa.me/201023906176?text=Hello%20Amr%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="whatsapp-float"
+  aria-label="Chat on WhatsApp"
+  title="Chat on WhatsApp"
+>
+  <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+  <i class="fab fa-whatsapp"></i>
+</a>
+
 <!-- =================== FOOTER =================== -->
 <footer>
   <div class="container">
     <p>Designed & Built by <span>Amr ElSheikh</span> &nbsp;||&nbsp; &copy; 2026 All rights reserved</p>
-    <p class="mt-2" style="font-size:0.72rem;">Made with <span style="color:var(--accent) ;font-size: medium;">♥</span> using HTML, CSS, JavaScript, Bootstrap & jQuery</p>
   </div>
 </footer>
-
 
 <!-- Scripts -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="script.js"> </script>
+<script src="script.js"></script>
 
 </body>
 </html>
-
