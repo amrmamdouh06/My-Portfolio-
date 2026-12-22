@@ -199,3 +199,24 @@ document.querySelectorAll('.grid-section').forEach((section) => {
     }
   });
 });
+
+(function () {
+  const LOADER_DURATION_MS = 3000; // المدة بالمللي ثانية (2000 = ثانيتان)
+  const preloader = document.getElementById('portfolioPreloader');
+
+  if (!preloader) return;
+
+  window.addEventListener('load', () => {
+    window.setTimeout(() => {
+      preloader.classList.add('is-hidden');
+
+      preloader.addEventListener(
+        'transitionend',
+        () => {
+          preloader.remove();
+        },
+        { once: true }
+      );
+    }, LOADER_DURATION_MS);
+  });
+})();
